@@ -1,0 +1,4 @@
+SELECT pessoa.nome, emprego.empresa, emprego.salario
+FROM pessoa
+LEFT JOIN emprego ON pessoa.id_pessoa = emprego.id_pessoa
+WHERE emprego.salario > 1100;
